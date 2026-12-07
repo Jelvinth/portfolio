@@ -23,6 +23,7 @@ mobileToggle.addEventListener('click', () => {
 
     // Change icon based on state
     const isExpanded = navLinks.classList.contains('active');
+    mobileToggle.setAttribute('aria-expanded', String(isExpanded));
     mobileToggle.innerHTML = isExpanded
         ? '<i data-feather="x"></i>'
         : '<i data-feather="menu"></i>';
@@ -33,6 +34,7 @@ mobileToggle.addEventListener('click', () => {
 document.querySelectorAll('.nav-links a').forEach(link => {
     link.addEventListener('click', () => {
         navLinks.classList.remove('active');
+        mobileToggle.setAttribute('aria-expanded', 'false');
         mobileToggle.innerHTML = '<i data-feather="menu"></i>';
         feather.replace();
     });
