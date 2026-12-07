@@ -1,494 +1,126 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
-
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jelvinth Lakshmanan | AWS Data Engineer | Python Developer</title>
-    <meta name="description"
-        content="Portfolio of Jelvinth Lakshmanan, an AWS Data Engineer and Python Developer with 4+ years of experience in ETL pipelines, PySpark, Databricks, AWS data services, web scraping, and backend development.">
-    <meta name="keywords"
-        content="AWS Data Engineer, Python Developer, PySpark, Databricks, AWS Glue, Amazon S3, Redshift, Athena, Apache Airflow, ETL">
-    <meta name="author" content="Jelvinth Lakshmanan">
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700;800&display=swap"
-        rel="stylesheet">
-    <!-- Icons -->
-    <script src="https://unpkg.com/feather-icons"></script>
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="assets/css/style.css">
-    <style>
-        /* Small additions for the expanded portfolio content; existing theme and animations remain intact. */
-        .experience-company { margin-bottom: 0.65rem; }
-        .experience-summary { color: var(--text-secondary); margin: 0.75rem 0 0.9rem; }
-        .project-card .project-info { min-height: 250px; }
-        .project-card .project-info p strong { color: var(--text-primary); }
-        .detail-link { overflow-wrap: anywhere; }
-        .language-list { display: flex; flex-wrap: wrap; gap: 0.75rem; }
-        .language-list span {
-            display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.65rem 1rem;
-            border-radius: 999px; background: rgba(255,255,255,0.04);
-            border: 1px solid var(--glass-border); color: var(--text-primary);
-        }
-        .contact-details {
-            display: flex; justify-content: center; flex-wrap: wrap; gap: 1rem 1.5rem;
-            margin-top: 1.75rem; color: var(--text-secondary); font-size: 0.92rem;
-        }
-        .contact-details a { color: var(--text-primary); }
-        .contact-details a:hover { color: var(--accent-2); }
-        @media screen and (max-width: 768px) {
-            .project-card[style*="grid"] { display: flex !important; }
-            .project-card[style*="grid"] .project-img-placeholder { min-height: 180px !important; }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b12">
+  <meta name="description" content="Jelvinth Lakshmanan — AWS Data Engineer building resilient data platforms, intelligent pipelines and cloud-native solutions.">
+  <title>Jelvinth Lakshmanan — AWS Data Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#080b12;--panel:rgba(255,255,255,.065);--panel2:rgba(255,255,255,.095);--line:rgba(255,255,255,.14);--text:#f3f6fb;--muted:#a1adbd;--lime:#c9f36b;--cyan:#83e7ed;--purple:#b8a4ff;--radius:24px;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.65;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;z-index:-3;background:radial-gradient(ellipse at 16% 14%,rgba(97,133,190,.16),transparent 38%),radial-gradient(ellipse at 86% 22%,rgba(133,102,227,.13),transparent 34%),radial-gradient(ellipse at 53% 90%,rgba(107,195,177,.08),transparent 42%),#080b12}
+    body:after{content:"";position:fixed;inset:0;z-index:-2;opacity:.16;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.14'/%3E%3C/svg%3E")}
+    a{color:inherit;text-decoration:none}button{font:inherit}::selection{background:var(--lime);color:#10150a}.mono,.eyebrow,.metric-label,.tag,.nav-status{font-family:"DM Mono",monospace;letter-spacing:.06em;text-transform:uppercase}
+    .ambient{position:fixed;width:420px;height:420px;border-radius:50%;filter:blur(100px);opacity:.15;z-index:-1;pointer-events:none;animation:drift 18s ease-in-out infinite alternate}.ambient.one{background:#7b70e8;top:5%;right:-180px}.ambient.two{background:#73dcca;bottom:-180px;left:-180px;animation-delay:-8s}
+    @keyframes drift{to{transform:translate3d(-60px,70px,0) scale(1.15)}}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}.glass{background:linear-gradient(135deg,rgba(255,255,255,.105),rgba(255,255,255,.035));border:1px solid var(--line);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 22px 70px rgba(0,0,0,.25);backdrop-filter:blur(24px) saturate(145%);-webkit-backdrop-filter:blur(24px) saturate(145%);position:relative;overflow:hidden}.glass:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(120deg,rgba(255,255,255,.12),transparent 25%,transparent 70%,rgba(255,255,255,.045));opacity:.65}
+    .nav{position:fixed;top:18px;left:0;right:0;z-index:20;display:flex;justify-content:center;padding:0 20px}.nav-inner{width:min(960px,100%);height:64px;border-radius:999px;padding:0 18px 0 24px;display:flex;align-items:center;justify-content:space-between}.brand{font-size:.94rem;font-weight:800;letter-spacing:-.04em}.brand b{color:var(--lime)}.nav-links{display:flex;align-items:center;gap:25px;font-size:.78rem;color:#d0d7e2}.nav-links a{transition:color .25s}.nav-links a:hover{color:var(--lime)}.nav-status{font-size:.62rem;color:var(--lime);display:flex;align-items:center;gap:8px}.pulse{width:7px;height:7px;background:var(--lime);border-radius:50%;box-shadow:0 0 13px var(--lime);animation:pulse 2s infinite}@keyframes pulse{50%{opacity:.35;box-shadow:0 0 3px var(--lime)}}.menu{display:none;border:0;background:transparent;color:white;font-size:1.4rem}
+    .hero{min-height:100vh;display:grid;align-items:center;padding:140px 0 80px;position:relative}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:50px}.eyebrow{font-size:.7rem;color:var(--lime);display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";height:1px;width:34px;background:var(--lime)}h1{font-size:clamp(3.2rem,7.3vw,6.8rem);line-height:.99;letter-spacing:-.085em;margin:25px 0 24px;font-weight:800;max-width:780px}.gradient{background:linear-gradient(105deg,#fff 7%,#d1d9e4 39%,#a9efdf 75%,#c9f36b);-webkit-background-clip:text;background-clip:text;color:transparent}.hero-copy{font-size:1.03rem;color:var(--muted);max-width:600px}.hero-copy strong{color:#eaf0f8;font-weight:600}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.btn{border-radius:999px;padding:13px 21px;font-size:.8rem;font-weight:800;display:inline-flex;align-items:center;gap:10px;transition:transform .3s,box-shadow .3s,background .3s;border:1px solid var(--line)}.btn:hover{transform:translateY(-3px)}.btn-primary{background:var(--lime);color:#11170b;border-color:transparent;box-shadow:0 8px 28px rgba(201,243,107,.18)}.btn-primary:hover{box-shadow:0 12px 38px rgba(201,243,107,.3)}.btn-glass{background:rgba(255,255,255,.06);color:var(--text)}.micro{margin-top:27px;display:flex;gap:20px;flex-wrap:wrap;font-size:.7rem;color:#8491a2}.micro span{display:flex;align-items:center;gap:8px}.micro i{width:5px;height:5px;border-radius:50%;background:var(--cyan)}
+    .device-stage{min-height:550px;display:grid;place-items:center;perspective:1200px;position:relative}.device-glow{position:absolute;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,rgba(152,151,255,.24),rgba(106,221,213,.09) 40%,transparent 70%);filter:blur(12px)}.phone{width:276px;height:530px;border-radius:43px;padding:9px;background:linear-gradient(145deg,#aab5c7,#3d4659 22%,#171c29 50%,#8994a8);box-shadow:0 40px 100px rgba(0,0,0,.62),inset 0 1px 2px rgba(255,255,255,.7);transform:rotateY(-13deg) rotateX(5deg);animation:phoneIn 1.3s cubic-bezier(.2,.8,.2,1) both,float 7s ease-in-out 1.3s infinite}.phone-screen{height:100%;border-radius:35px;overflow:hidden;position:relative;background:radial-gradient(circle at 20% 12%,rgba(138,127,236,.4),transparent 38%),radial-gradient(circle at 90% 88%,rgba(109,221,205,.22),transparent 35%),#0b101b;border:1px solid rgba(255,255,255,.23);padding:18px 15px}.island{width:82px;height:22px;background:#030508;border-radius:100px;margin:-10px auto 24px;position:relative;z-index:2}.phone-top{display:flex;justify-content:space-between;color:#aeb9c9;font:10px "DM Mono";margin:0 5px 25px}.phone-intro{font-size:10px;color:var(--lime);font-family:"DM Mono";letter-spacing:.08em}.phone-name{font-size:30px;font-weight:800;line-height:1.03;letter-spacing:-.07em;margin:9px 0}.phone-role{font-size:9px;color:#b0bbca}.phone-avatar{width:62px;height:62px;border-radius:22px;margin:18px 0;background:linear-gradient(145deg,rgba(255,255,255,.35),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.3);display:grid;place-items:center;font-size:24px;color:var(--lime);box-shadow:inset 0 1px 10px rgba(255,255,255,.13)}.phone-widget{border-radius:17px;padding:13px;background:rgba(255,255,255,.075);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(20px);margin:12px 0}.widget-head{display:flex;justify-content:space-between;font:8px "DM Mono";color:#aeb9c9}.widget-head b{color:var(--lime)}.bars{height:58px;display:flex;align-items:end;gap:6px;margin-top:12px}.bars span{flex:1;border-radius:5px 5px 2px 2px;background:linear-gradient(180deg,var(--cyan),rgba(131,231,237,.15));animation:bar 2.5s ease-in-out infinite alternate}.bars span:nth-child(1){height:35%}.bars span:nth-child(2){height:65%;animation-delay:.2s}.bars span:nth-child(3){height:48%;animation-delay:.4s}.bars span:nth-child(4){height:85%;animation-delay:.6s}.bars span:nth-child(5){height:57%;animation-delay:.8s}.bars span:nth-child(6){height:100%;animation-delay:1s}.bars span:nth-child(7){height:72%;animation-delay:1.2s}@keyframes bar{to{transform:scaleY(.72);transform-origin:bottom;opacity:.65}}.phone-bottom{display:flex;gap:6px;margin-top:13px}.phone-bottom span{font:7px "DM Mono";padding:7px 8px;border-radius:30px;background:rgba(255,255,255,.07);color:#b9c6d4}.float-card{position:absolute;border-radius:16px;padding:13px 16px;font-size:10px;color:#dbe5f0;animation:float 6s ease-in-out infinite}.float-card b{display:block;color:var(--lime);font:9px "DM Mono";margin-bottom:3px}.float-one{top:75px;right:-5px}.float-two{bottom:85px;left:-10px;animation-delay:-3s}@keyframes phoneIn{from{opacity:0;transform:translateY(35px) rotateY(-25deg) rotateX(8deg) scale(.92)}to{opacity:1;transform:rotateY(-13deg) rotateX(5deg) scale(1)}}@keyframes float{50%{translate:0 -12px}}
+    .section{padding:110px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:42px}.kicker{font:10px "DM Mono";color:var(--lime);letter-spacing:.15em;text-transform:uppercase}.section h2{font-size:clamp(2.1rem,4vw,3.7rem);line-height:1.05;letter-spacing:-.07em;margin:12px 0 0}.section-intro{max-width:410px;color:var(--muted);font-size:.88rem}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.metric{border-radius:19px;padding:22px}.metric strong{display:block;font-size:2rem;letter-spacing:-.07em}.metric-label{font-size:.62rem;color:#9ba8b8}.metric small{color:var(--lime);font-size:.7rem}
+    .architecture{border-radius:28px;padding:32px}.arch-top{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-bottom:30px}.arch-top h3{margin:0;font-size:1.1rem}.arch-top p{margin:4px 0;color:var(--muted);font-size:.78rem}.live-pill{font:9px "DM Mono";color:var(--lime);border:1px solid rgba(201,243,107,.3);padding:7px 10px;border-radius:20px}.pipeline{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;position:relative}.pipeline:before{content:"";position:absolute;top:43px;left:9%;right:9%;height:1px;background:linear-gradient(90deg,transparent,var(--cyan),var(--lime),transparent);opacity:.5}.stage{border-radius:18px;padding:20px 17px;z-index:1;background:rgba(9,14,24,.85);border:1px solid rgba(255,255,255,.12);transition:transform .35s,border-color .35s}.stage:hover{transform:translateY(-7px);border-color:rgba(201,243,107,.45)}.stage-icon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(131,231,237,.2),rgba(184,164,255,.15));border:1px solid rgba(255,255,255,.16);font-size:19px;margin-bottom:18px}.stage small{font:9px "DM Mono";color:var(--lime)}.stage h4{margin:5px 0;font-size:1rem}.stage p{margin:0;color:var(--muted);font-size:.72rem}.flowline{height:2px;background:linear-gradient(90deg,var(--cyan),var(--lime));transform-origin:left;animation:flow 3s ease-in-out infinite}@keyframes flow{50%{transform:scaleX(.55);opacity:.35}}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px}.panel{border-radius:24px;padding:28px}.panel h3{margin:0 0 9px;font-size:1.15rem}.panel>p{color:var(--muted);font-size:.85rem;margin-top:0}.skill-cloud{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}.tag{font-size:.62rem;padding:8px 11px;border-radius:30px;color:#dce6f2;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.12);transition:all .25s}.tag:hover{background:rgba(201,243,107,.1);border-color:rgba(201,243,107,.35);color:var(--lime);transform:translateY(-2px)}
+    .timeline{display:grid;gap:14px}.job{border-radius:22px;padding:25px 28px;display:grid;grid-template-columns:175px 1fr;gap:25px}.job-date{font:10px "DM Mono";color:var(--lime);padding-top:5px}.job h3{margin:0;font-size:1.1rem}.job-company{color:#d4deeb;font-size:.83rem;margin:4px 0 10px}.job ul{margin:0;padding-left:17px;color:var(--muted);font-size:.78rem}.job li{margin:5px 0}
+    .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.project{border-radius:23px;padding:25px;min-height:320px;display:flex;flex-direction:column;transition:transform .35s,border-color .35s}.project:hover{transform:translateY(-8px);border-color:rgba(131,231,237,.45)}.project-no{font:10px "DM Mono";color:var(--lime)}.project h3{font-size:1.25rem;letter-spacing:-.04em;line-height:1.2;margin:26px 0 10px}.project p{color:var(--muted);font-size:.79rem}.project .skill-cloud{margin-top:auto;padding-top:17px}.project-link{display:inline-flex;margin-top:20px;color:var(--lime);font-size:.75rem;font-weight:800;gap:7px}.project-link:hover{gap:12px}
+    .edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.edu{border-radius:20px;padding:23px}.edu h3{font-size:1rem;margin:0 0 6px}.edu p{color:var(--muted);margin:0;font-size:.8rem}.edu small{font:9px "DM Mono";color:var(--lime)}
+    .contact{border-radius:30px;padding:55px;text-align:center;background:radial-gradient(circle at 50% 0,rgba(131,231,237,.13),transparent 55%),linear-gradient(135deg,rgba(255,255,255,.09),rgba(255,255,255,.025))}.contact h2{max-width:700px;margin:12px auto;font-size:clamp(2.4rem,5vw,4.4rem);line-height:1.02;letter-spacing:-.075em}.contact p{color:var(--muted);max-width:560px;margin:18px auto 28px;font-size:.88rem}.contact-links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.contact-links a{font-size:.78rem;color:#dce6ef;border-bottom:1px solid rgba(255,255,255,.22);padding:7px}
+    footer{padding:35px 0 50px;color:#7f8b9a;font-size:.7rem}.footer-inner{display:flex;justify-content:space-between;gap:20px;border-top:1px solid rgba(255,255,255,.1);padding-top:22px}.footer-inner a{color:#dce5ef}
+    .reveal{opacity:0;transform:translateY(25px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:translateY(0)}.delay{transition-delay:.15s}
+    .cursor-glow{position:fixed;width:300px;height:300px;pointer-events:none;z-index:-1;border-radius:50%;background:radial-gradient(circle,rgba(131,231,237,.07),transparent 68%);transform:translate(-50%,-50%)}
+    @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:20px}.hero-copy{max-width:670px}.device-stage{min-height:580px}.phone{transform:none;animation:phoneIn 1.3s ease both,float 7s ease-in-out 1.3s infinite}.float-one{right:8%}.float-two{left:6%}.projects{grid-template-columns:1fr 1fr}.pipeline{grid-template-columns:1fr 1fr}.pipeline:before{display:none}.metrics{grid-template-columns:1fr 1fr}}
+    @media(max-width:650px){.wrap{width:min(100% - 34px,var(--max))}.nav{top:10px;padding:0 12px}.nav-inner{height:58px;padding:0 17px}.nav-links{display:none;position:absolute;top:67px;left:12px;right:12px;padding:20px;border-radius:22px;flex-direction:column;align-items:stretch;background:rgba(13,18,29,.9);backdrop-filter:blur(25px);border:1px solid var(--line)}.nav-links.open{display:flex}.menu{display:block}.nav-status{display:none}.hero{padding-top:115px}.hero-grid{gap:5px}h1{font-size:clamp(3.1rem,16vw,5rem)}.hero-copy{font-size:.9rem}.device-stage{min-height:555px;transform:scale(.91);margin:-8px -25px}.section{padding:78px 0}.section-head{display:block}.section-intro{margin-top:18px}.metrics{gap:8px}.metric{padding:17px}.metric strong{font-size:1.65rem}.architecture{padding:20px}.arch-top{align-items:flex-start}.pipeline{gap:8px}.stage{padding:14px 12px}.stage h4{font-size:.85rem}.stage p{font-size:.67rem}.two-col,.projects,.edu-grid{grid-template-columns:1fr}.job{grid-template-columns:1fr;gap:9px;padding:22px}.contact{padding:38px 20px}.footer-inner{display:block}.footer-inner span{display:block;margin-top:8px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+  </style>
 </head>
-
 <body>
-    <div class="blob blob-1"></div>
-    <div class="blob blob-2"></div>
-
-    <header id="navbar">
-        <nav class="nav-container">
-            <a href="#" class="logo">Jelvinth Lakshmanan<span class="text-accent">.</span></a>
-            <button class="mobile-toggle" aria-label="Toggle Navigation" aria-expanded="false">
-                <i data-feather="menu"></i>
-            </button>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact" class="btn btn-outline nav-btn">Let's Talk</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main>
-        <!-- Hero Section -->
-        <section id="hero" class="hero text-center">
-            <div class="hero-content reveal" style="max-width: 850px; margin: 0 auto;">
-                <p class="greeting">AWS Data Engineer · Python Developer</p>
-                <div id="profile-avatar"
-                    style="margin: 1rem auto; width: 140px; height: 140px; border-radius: 50%; overflow: hidden; border: 3px solid var(--accent-color); box-shadow: 0 10px 25px rgba(0,0,0,0.5);">
-                    <img src="assets/images/profile-pic.png" alt="Jelvinth Lakshmanan"
-                        style="width: 100%; height: 100%; object-fit: cover;">
-                </div>
-                <h1 class="hero-title">Building scalable <span class="gradient-text">data pipelines</span><br>and reliable data solutions.</h1>
-                <p class="hero-subtitle mx-auto">I'm Jelvinth Lakshmanan, a Data Engineer with 4+ years of experience building automated ETL pipelines, cloud data platforms, distributed processing workflows, and Python-based data solutions.</p>
-                <div class="hero-cta justify-center">
-                    <a href="#projects" class="btn btn-primary">Explore My Work</a>
-                    <a href="assets/docs/Jelvinth Lakshmanan.pdf" class="btn btn-outline" target="_blank" rel="noopener">Download CV <i
-                            data-feather="download"></i></a>
-                    <a href="https://github.com/Jelvinth" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub"><i
-                            data-feather="github"></i></a>
-                    <a href="https://www.linkedin.com/in/jelvinth-lakshmanan/" target="_blank" rel="noopener" class="social-icon"
-                        aria-label="LinkedIn"><i data-feather="linkedin"></i></a>
-                </div>
-            </div>
-        </section>
-
-        <!-- About Section -->
-        <section id="about" class="section">
-            <h2 class="section-title reveal">Behind the <span class="text-accent">Code</span></h2>
-            <div class="about-grid">
-                <div class="about-text reveal">
-                    <p>I am a Data Engineer and Python Developer with 4+ years of professional experience across cloud data engineering, web data extraction, automation, and backend development. My primary focus is designing dependable data workflows using Python, PySpark, SQL, AWS services, Databricks, and Apache Airflow.</p>
-                    <p>In my current role, I work on large-scale ingestion and transformation workflows, analytical data stores, and data quality automation. I enjoy solving engineering challenges such as schema drift, incremental processing, query optimization, distributed data processing, and reliable pipeline orchestration.</p>
-                    <p>My earlier experience in web scraping and backend development strengthened my ability to work with varied data sources, build automation, and create practical solutions from raw data.</p>
-                    <div class="stats">
-                        <div class="stat-item">
-                            <span class="stat-num">4+</span>
-                            <span class="stat-label">Years Experience</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-num">3</span>
-                            <span class="stat-label">Professional Roles</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-num">500GB+</span>
-                            <span class="stat-label">Daily Data Volume</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="about-image reveal reveal-delay-1">
-                    <div class="glass-card" style="padding: 2rem; border-radius: 12px;">
-                        <div class="skill-category-header">
-                            <i data-feather="database" class="text-accent"></i>
-                            <h3>What I Work On</h3>
-                        </div>
-                        <div class="skill-tags">
-                            <span>Cloud Data Engineering</span>
-                            <span>ETL Pipeline Development</span>
-                            <span>Distributed Processing</span>
-                            <span>Data Lake Architecture</span>
-                            <span>Data Warehousing</span>
-                            <span>Data Quality</span>
-                            <span>Workflow Automation</span>
-                            <span>Web Data Extraction</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Experience Section -->
-        <section id="experience" class="section">
-            <h2 class="section-title text-center reveal">Professional <span class="text-accent">Experience</span></h2>
-            <div class="timeline reveal">
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content glass-card">
-                        <h3>Data Engineer</h3>
-                        <h4 class="experience-company">Xenops Technologies Private Limited <span class="text-accent">|</span> Bangalore, India</h4>
-                        <span class="timeline-date"><i data-feather="calendar"></i> September 2024 – Present</span>
-                        <p class="experience-summary">Working on scalable data lake and data engineering workflows using AWS, Python, PySpark, Databricks, and Apache Airflow.</p>
-                        <ul class="timeline-list">
-                            <li>Build and operate end-to-end ETL pipelines using Python, PySpark, and Databricks to process 500GB+ of daily telemetry data for downstream analytics.</li>
-                            <li>Develop AWS data workflows using Amazon S3, AWS Glue, and AWS Lambda integrated with Databricks, reducing pipeline latency by 30%.</li>
-                            <li>Automate 20+ scheduled batch and real-time ingestion pipelines using Apache Airflow, reducing manual execution effort by 15 hours per week.</li>
-                            <li>Optimize SQL queries and stored procedures across Amazon Redshift and relational databases, improving analytical query performance by up to 40%.</li>
-                            <li>Use Amazon Athena for ad-hoc analysis, accelerating reporting cycles for cross-functional stakeholders by 25%.</li>
-                            <li>Generate automated exploratory data analysis and profiling reports using Pandas and ydata-profiling to support data quality assessments.</li>
-                            <li>Implement automated validation and anomaly checks in Databricks notebooks, supporting 99.9% data integrity across pipelines.</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content glass-card">
-                        <h3>Data Mining Engineer</h3>
-                        <h4 class="experience-company">Hashwave Technologies <span class="text-accent">|</span> Kochi, Kerala, India</h4>
-                        <span class="timeline-date"><i data-feather="calendar"></i> April 2022 – August 2024</span>
-                        <ul class="timeline-list">
-                            <li>Designed multi-threaded web scraping solutions using Scrapy, Selenium, Playwright, and BeautifulSoup to extract over one million structured and unstructured records monthly.</li>
-                            <li>Developed Python and Pandas automation scripts to sanitize and structure raw extracted data, reducing data preparation turnaround time by 50%.</li>
-                            <li>Managed high-volume data storage in MongoDB and MySQL, optimizing indexes and schemas to reduce data retrieval time by 35%.</li>
-                            <li>Built anti-bot and CAPTCHA-handling workflows to maintain 99%+ uptime for recurring data extraction jobs.</li>
-                            <li>Worked directly with clients to define extraction requirements and mentored three junior engineers on web scraping practices.</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content glass-card">
-                        <h3>Python Developer Trainee</h3>
-                        <h4 class="experience-company">Business Technology Research &amp; Analytics Centre <span class="text-accent">|</span> Kannur, Kerala, India</h4>
-                        <span class="timeline-date"><i data-feather="calendar"></i> November 2021 – February 2022</span>
-                        <ul class="timeline-list">
-                            <li>Developed backend modules and RESTful APIs using Python and Django.</li>
-                            <li>Implemented ORM-based database operations and user authentication workflows.</li>
-                            <li>Designed and maintained relational schemas in MySQL, writing optimized queries and managing database migrations.</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Skills Section -->
-        <section id="skills" class="section">
-            <h2 class="section-title text-center reveal">Technical <span class="text-accent">Skills</span></h2>
-            <div class="skills-grid reveal">
-                <div class="skill-category glass-card">
-                    <div class="skill-category-header">
-                        <i data-feather="cloud" class="text-accent"></i>
-                        <h3>AWS &amp; Cloud Data Platforms</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span>Amazon S3</span>
-                        <span>AWS Glue</span>
-                        <span>AWS Lambda</span>
-                        <span>Amazon Athena</span>
-                        <span>Amazon Redshift</span>
-                        <span>Databricks</span>
-                    </div>
-                </div>
-                <div class="skill-category glass-card">
-                    <div class="skill-category-header">
-                        <i data-feather="activity" class="text-accent"></i>
-                        <h3>Big Data &amp; Processing</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span>PySpark</span>
-                        <span>Apache Spark</span>
-                        <span>Apache Airflow</span>
-                        <span>Pandas</span>
-                        <span>ETL Pipelines</span>
-                        <span>Data Warehousing</span>
-                    </div>
-                </div>
-                <div class="skill-category glass-card">
-                    <div class="skill-category-header">
-                        <i data-feather="code" class="text-accent"></i>
-                        <h3>Programming Languages</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span>Python</span>
-                        <span>SQL</span>
-                        <span>JavaScript</span>
-                        <span>HTML5</span>
-                        <span>CSS3</span>
-                    </div>
-                </div>
-                <div class="skill-category glass-card">
-                    <div class="skill-category-header">
-                        <i data-feather="layers" class="text-accent"></i>
-                        <h3>Frameworks &amp; Libraries</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span>Django</span>
-                        <span>FastAPI</span>
-                        <span>REST APIs</span>
-                        <span>Scrapy</span>
-                        <span>Playwright</span>
-                        <span>Selenium</span>
-                        <span>BeautifulSoup</span>
-                        <span>Requests</span>
-                        <span>ydata-profiling</span>
-                    </div>
-                </div>
-                <div class="skill-category glass-card">
-                    <div class="skill-category-header">
-                        <i data-feather="database" class="text-accent"></i>
-                        <h3>Databases</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span>Amazon Redshift</span>
-                        <span>MySQL</span>
-                        <span>MongoDB</span>
-                    </div>
-                </div>
-                <div class="skill-category glass-card">
-                    <div class="skill-category-header">
-                        <i data-feather="tool" class="text-accent"></i>
-                        <h3>Developer Tools</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span>Git</span>
-                        <span>GitHub</span>
-                        <span>Docker</span>
-                        <span>Windows Server</span>
-                        <span>LLM Tools</span>
-                    </div>
-                </div>
-                <div class="skill-category glass-card">
-                    <div class="skill-category-header">
-                        <i data-feather="target" class="text-accent"></i>
-                        <h3>Areas of Expertise</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span>ETL Automation</span>
-                        <span>Data Validation</span>
-                        <span>Schema Evolution</span>
-                        <span>Query Optimization</span>
-                        <span>Web Scraping</span>
-                        <span>Dynamic Content Extraction</span>
-                        <span>Anti-bot Handling</span>
-                        <span>Python Automation</span>
-                    </div>
-                </div>
-
-                <!-- Certifications retained from the existing portfolio -->
-                <div class="skill-category glass-card" style="grid-column: 1 / -1;">
-                    <div class="skill-category-header">
-                        <i data-feather="award" class="text-accent"></i>
-                        <h3>Certifications</h3>
-                    </div>
-                    <div class="certifications-list" style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1rem;">
-                        <span class="cert-badge"
-                            style="background: rgba(var(--accent-rgb), 0.1); padding: 0.5rem 1rem; border-radius: 20px; border: 1px solid var(--accent-color); font-size: 0.9rem;">
-                            <i data-feather="check-circle" style="width: 14px; height: 14px; display: inline-block; vertical-align: middle; margin-right: 5px;"></i>
-                            Foundations of Data Science – Google (2026)
-                        </span>
-                        <span class="cert-badge"
-                            style="background: rgba(var(--accent-rgb), 0.1); padding: 0.5rem 1rem; border-radius: 20px; border: 1px solid var(--accent-color); font-size: 0.9rem;">
-                            <i data-feather="check-circle" style="width: 14px; height: 14px; display: inline-block; vertical-align: middle; margin-right: 5px;"></i>
-                            Python for Data Science, AI &amp; Development – IBM (2026)
-                        </span>
-                    </div>
-                </div>
-
-                <div class="skill-category glass-card" style="grid-column: 1 / -1; margin-top: 1rem;">
-                    <div class="skill-category-header">
-                        <i data-feather="book-open" class="text-accent"></i>
-                        <h3>Currently Exploring</h3>
-                    </div>
-                    <p style="margin-top: 0.5rem; color: var(--text-color); opacity: 0.9; font-size: 0.95rem;">
-                        Continuing to learn and explore <strong class="text-accent">LangChain</strong>,
-                        <strong class="text-accent">React</strong>, and modern <strong class="text-accent">cloud deployment</strong> practices.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section id="projects" class="section">
-            <h2 class="section-title reveal">Featured <span class="text-accent">Projects</span></h2>
-            <div class="projects-grid">
-                <article class="project-card glass-card reveal">
-                    <div class="project-cover">
-                        <img src="assets/images/projects/data-lake-architecture.svg"
-                            alt="Illustration of an AWS data lake with bronze, silver, and gold data layers"
-                            loading="lazy" decoding="async">
-                    </div>
-                    <div class="project-info">
-                        <div class="project-tags">
-                            <span>Python</span><span>AWS S3</span><span>AWS Glue</span><span>Amazon Athena</span><span>SQL</span>
-                        </div>
-                        <h3>Automated Data Lake Architecture</h3>
-                        <p><strong>Overview:</strong> Built an AWS data lake using Amazon S3, AWS Glue ETL jobs, and Athena to centralize raw analytical data.</p>
-                        <p><strong>Implementation:</strong> Automated schema discovery and configured partitioning strategies to organize data and support efficient analytical queries.</p>
-                        <p><strong>Impact:</strong> Saved 20+ hours of manual data cataloging each month and reduced data scanning costs and query latency by over 30%.</p>
-                    </div>
-                </article>
-
-                <article class="project-card glass-card reveal reveal-delay-1">
-                    <div class="project-cover">
-                        <img src="assets/images/projects/customer-ticketing-trends.svg"
-                            alt="Illustration of a customer ticketing analytics dashboard and data pipeline"
-                            loading="lazy" decoding="async">
-                    </div>
-                    <div class="project-info">
-                        <div class="project-tags">
-                            <span>Python</span><span>Apache Airflow</span><span>AWS S3</span><span>Lambda</span><span>Redshift</span>
-                        </div>
-                        <h3>Customer Ticketing Trend System</h3>
-                        <p><strong>Overview:</strong> Designed an automated data pipeline to ingest 100,000+ daily ticketing logs from multiple sources into Amazon Redshift for unified analytics.</p>
-                        <p><strong>Implementation:</strong> Built Python transformation scripts to cleanse raw ticketing records and prepare consistent data for reporting.</p>
-                        <p><strong>Impact:</strong> Reduced reporting anomalies by 95% and created a unified dataset for ticketing trend analysis.</p>
-                    </div>
-                </article>
-
-                <article class="project-card glass-card reveal">
-                    <div class="project-cover">
-                        <img src="assets/images/projects/shipment-data-extractor.svg"
-                            alt="Illustration of shipment PDF document fields extracted into structured API data"
-                            loading="lazy" decoding="async">
-                    </div>
-                    <div class="project-info">
-                        <div class="project-tags">
-                            <span>Python</span><span>FastAPI</span><span>LLM</span><span>OCR</span>
-                        </div>
-                        <h3>Shipment Data Extractor API</h3>
-                        <p><strong>Problem:</strong> Manual data entry from Bills of Lading, invoices, and other logistics documents can be slow and error-prone.</p>
-                        <p><strong>Approach:</strong> Developed an AI-assisted API with FastAPI and LLM-based document parsing to extract structured shipment information from PDF documents.</p>
-                        <p><strong>Outcome:</strong> Automated extraction of key shipment fields and made the results accessible through an API.</p>
-                        <a href="https://github.com/Jelvinth/shipmentextractor_ai" target="_blank" rel="noopener"
-                            class="project-link btn btn-outline">View Project <i data-feather="github" style="margin-left: 8px;"></i></a>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <!-- Education and Languages -->
-        <section id="education" class="section">
-            <h2 class="section-title text-center reveal">Education &amp; <span class="text-accent">Languages</span></h2>
-            <div class="skills-grid reveal">
-                <div class="skill-category glass-card">
-                    <div class="skill-category-header">
-                        <i data-feather="book" class="text-accent"></i>
-                        <h3>Master in Network Administration</h3>
-                    </div>
-                    <p>Jetking Learning Centre, Kochi, Kerala</p>
-                    <span class="timeline-date"><i data-feather="calendar"></i> 2019 – 2021</span>
-                </div>
-                <div class="skill-category glass-card">
-                    <div class="skill-category-header">
-                        <i data-feather="book-open" class="text-accent"></i>
-                        <h3>Bachelor of Computer Applications (BCA)</h3>
-                    </div>
-                    <p>Kannur University, Kannur, Kerala</p>
-                    <span class="timeline-date"><i data-feather="calendar"></i> 2016 – 2019</span>
-                </div>
-                <div class="skill-category glass-card" style="grid-column: 1 / -1;">
-                    <div class="skill-category-header">
-                        <i data-feather="message-circle" class="text-accent"></i>
-                        <h3>Languages</h3>
-                    </div>
-                    <div class="language-list">
-                        <span>English <small>· Full Professional Proficiency</small></span>
-                        <span>Malayalam <small>· Native</small></span>
-                        <span>Hindi <small>· Working Proficiency</small></span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact" class="section contact-section">
-            <div class="contact-card glass-card reveal">
-                <h2 class="section-title text-center">Let's build something <span
-                        class="gradient-text">Extraordinary</span>.</h2>
-                <p class="text-center contact-text">Open to opportunities and conversations around AWS Data Engineering, big data processing, Python development, and scalable data platforms.</p>
-                <div class="contact-details">
-                    <span><i data-feather="mail"></i> <a href="mailto:jelvinthlakshmanan99@gmail.com">jelvinthlakshmanan99@gmail.com</a></span>
-                    <span><i data-feather="phone"></i> <a href="tel:+917012456529">+91 70124 56529</a></span>
-                    <span><i data-feather="map-pin"></i> Kannur, Kerala, India</span>
-                </div>
-                <div class="contact-form-container">
-                    <form
-                        action="https://docs.google.com/forms/d/e/1FAIpQLSc9hHRffA1iP_Q-16PiuhG71p8EUE6P8jX8GobWnjXWolHYOQ/formResponse"
-                        method="POST" target="hidden_iframe" onsubmit="submitted=true;">
-                        <div class="form-group">
-                            <label for="name">Name</label>
-                            <input type="text" id="name" name="entry.1413265968" class="form-control" required
-                                placeholder="John Doe">
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" name="entry.477429757" class="form-control" required
-                                placeholder="john@example.com">
-                        </div>
-                        <div class="form-group">
-                            <label for="comments">Message</label>
-                            <textarea id="comments" name="entry.1028157164" class="form-control" rows="4" required
-                                placeholder="Your message here..."></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-lg w-100">Send Message <i
-                                data-feather="send"></i></button>
-                    </form>
-                    <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;"
-                        onload="if(submitted) {document.querySelector('.contact-form-container').innerHTML = '<h3 class=\'success-msg\'>Thanks for reaching out! I will get back to you soon.</h3>';}"></iframe>
-                    <script>var submitted = false;</script>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="footer-content">
-            <p>&copy; <span id="year"></span> Jelvinth Lakshmanan. Designed &amp; Built with passion.</p>
-            <div class="footer-socials">
-                <a href="https://github.com/Jelvinth" aria-label="GitHub" target="_blank" rel="noopener"><i
-                        data-feather="github"></i></a>
-                <a href="https://www.linkedin.com/in/jelvinth-lakshmanan/" aria-label="LinkedIn" target="_blank" rel="noopener"><i
-                        data-feather="linkedin"></i></a>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Glowing 3D Orbs Background -->
-    <div class="glow-orb orb-1"></div>
-    <div class="glow-orb orb-2"></div>
-
-    <script src="assets/js/script.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
-    <script>
-        document.addEventListener("DOMContentLoaded", () => {
-            if (window.VanillaTilt && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                VanillaTilt.init(document.querySelectorAll(".project-card, .timeline-content, .card"), {
-                    max: 10,
-                    speed: 400,
-                    glare: true,
-                    "max-glare": 0.15,
-                    scale: 1.02,
-                });
-            }
-        });
-    </script>
+  <div class="ambient one"></div><div class="ambient two"></div><div class="cursor-glow" id="cursorGlow"></div>
+  <header class="nav"><nav class="nav-inner glass">
+    <a class="brand" href="#home">JELVINTH<b>.</b></a>
+    <div class="nav-status"><i class="pulse"></i> OPEN TO OPPORTUNITIES</div>
+    <button class="menu" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <div class="nav-links" id="navLinks"><a href="#about">Profile</a><a href="#architecture">Architecture</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+  </nav></header>
+  <main>
+    <section class="hero" id="home"><div class="wrap hero-grid">
+      <div class="hero-copy-block">
+        <div class="eyebrow">AWS DATA ENGINEER · PYTHON SPECIALIST</div>
+        <h1>Data, with<br><span class="gradient">direction.</span></h1>
+        <p class="hero-copy">I’m <strong>Jelvinth Lakshmanan</strong> — a data engineer focused on building resilient cloud data platforms, scalable ETL pipelines and trusted analytics foundations with AWS, Python and distributed processing.</p>
+        <div class="actions"><a class="btn btn-primary" href="#projects">Explore selected work <span>↗</span></a><a class="btn btn-glass" href="assets/docs/Jelvinth%20Lakshmanan.pdf" target="_blank" rel="noopener">View résumé ↗</a></div>
+        <div class="micro"><span><i></i> AWS-first engineering</span><span><i></i> Python · SQL · PySpark</span><span><i></i> Kannur, India</span></div>
+      </div>
+      <div class="device-stage" aria-label="Interactive smartphone-style portfolio preview">
+        <div class="device-glow"></div>
+        <div class="phone"><div class="phone-screen">
+          <div class="island"></div><div class="phone-top"><span>9:41</span><span>●●●  ▰</span></div>
+          <div class="phone-intro">DIGITAL PROFILE / 001</div><div class="phone-name">Jelvinth<br> Lakshmanan.</div>
+          <div class="phone-role">AWS DATA ENGINEER</div><div class="phone-avatar">JL</div>
+          <div class="phone-widget"><div class="widget-head"><span>DATA PLATFORM / ACTIVITY</span><b>LIVE UI</b></div><div class="bars"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+          <div class="phone-widget"><div class="widget-head"><span>CORE STACK</span><b>01—05</b></div><div class="phone-bottom"><span>PYTHON</span><span>GLUE</span><span>SPARK</span></div><div class="phone-bottom"><span>ATHENA</span><span>REDSHIFT</span></div></div>
+          <div class="phone-bottom"><span>BUILD</span><span>ORCHESTRATE</span><span>OPTIMIZE</span></div>
+        </div></div>
+        <div class="float-card float-one glass"><b>DATA ENGINEERING</b>Cloud-native pipelines</div>
+        <div class="float-card float-two glass"><b>MEDALLION ARCHITECTURE</b>Bronze → Silver → Gold</div>
+      </div>
+    </div></section>
+    <section class="section" id="about"><div class="wrap">
+      <div class="section-head reveal"><div><div class="kicker">01 / PROFILE</div><h2>Engineering clarity<br>from complex data.</h2></div><p class="section-intro">From raw ingestion to analytics-ready datasets, I bring structure, reliability and performance to data workflows.</p></div>
+      <div class="metrics reveal"><div class="metric glass"><strong>5<span style="color:var(--lime)">+</span></strong><div class="metric-label">Years in technology</div><small>Data · Python · Automation</small></div><div class="metric glass"><strong>AWS</strong><div class="metric-label">Cloud ecosystem</div><small>S3 · Glue · Athena · Redshift</small></div><div class="metric glass"><strong>Py</strong><div class="metric-label">Engineering foundation</div><small>Python · SQL · PySpark</small></div><div class="metric glass"><strong>∞</strong><div class="metric-label">Curiosity</div><small>Build · Learn · Improve</small></div></div>
+    </div></section>
+    <section class="section" id="architecture"><div class="wrap">
+      <div class="section-head reveal"><div><div class="kicker">02 / SYSTEM DESIGN</div><h2>From landing zone<br>to trusted insight.</h2></div><p class="section-intro">A representative view of the AWS Medallion Architecture patterns used in data lake engineering.</p></div>
+      <div class="architecture glass reveal"><div class="arch-top"><div><h3>Cloud data pipeline</h3><p>Illustrative architecture · not connected to a live AWS account</p></div><span class="live-pill">● CONCEPT FLOW</span></div>
+        <div class="pipeline">
+          <article class="stage"><div class="stage-icon">⇣</div><small>01 / BRONZE</small><h4>Amazon S3</h4><p>Raw source ingestion, organized landing zones and durable storage.</p></article>
+          <article class="stage"><div class="stage-icon">◇</div><small>02 / SILVER</small><h4>AWS Glue + PySpark</h4><p>Schema handling, cleansing, deduplication and quality checks.</p></article>
+          <article class="stage"><div class="stage-icon">▦</div><small>03 / GOLD</small><h4>Amazon Redshift</h4><p>Curated datasets, business aggregations and analytical models.</p></article>
+          <article class="stage"><div class="stage-icon">⌁</div><small>04 / DISCOVER</small><h4>Amazon Athena</h4><p>Ad hoc SQL exploration, partition-aware querying and insights.</p></article>
+        </div><div class="flowline" style="margin:23px 3% 0;width:94%"></div>
+      </div>
+    </div></section>
+    <section class="section"><div class="wrap">
+      <div class="section-head reveal"><div><div class="kicker">03 / CAPABILITIES</div><h2>The tools behind<br>the systems.</h2></div><p class="section-intro">A practical toolkit for building, orchestrating and optimizing production-oriented data solutions.</p></div>
+      <div class="two-col">
+        <article class="panel glass reveal"><h3>Cloud & data platforms</h3><p>AWS services and architecture patterns for scalable analytics.</p><div class="skill-cloud"><span class="tag">Amazon S3</span><span class="tag">AWS Glue</span><span class="tag">Amazon Athena</span><span class="tag">Amazon Redshift</span><span class="tag">AWS Lambda</span><span class="tag">IAM</span><span class="tag">Medallion Architecture</span></div></article>
+        <article class="panel glass reveal delay"><h3>Data engineering</h3><p>Reliable data movement, transformation and workflow orchestration.</p><div class="skill-cloud"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">PySpark</span><span class="tag">Apache Spark</span><span class="tag">Apache Airflow</span><span class="tag">ETL / ELT</span><span class="tag">Parquet</span><span class="tag">Data Quality</span></div></article>
+        <article class="panel glass reveal"><h3>Backend & extraction</h3><p>Building APIs and robust extraction workflows across varied sources.</p><div class="skill-cloud"><span class="tag">FastAPI</span><span class="tag">Django</span><span class="tag">Scrapy</span><span class="tag">Playwright</span><span class="tag">Selenium</span><span class="tag">BeautifulSoup</span><span class="tag">REST APIs</span></div></article>
+        <article class="panel glass reveal delay"><h3>Data stores & tools</h3><p>Structured and document-oriented stores with disciplined delivery workflows.</p><div class="skill-cloud"><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Docker</span><span class="tag">Linux</span></div></article>
+      </div>
+    </div></section>
+    <section class="section" id="experience"><div class="wrap">
+      <div class="section-head reveal"><div><div class="kicker">04 / CAREER</div><h2>Experience in<br>building what matters.</h2></div><p class="section-intro">A progression through data engineering, extraction systems and Python application development.</p></div>
+      <div class="timeline">
+        <article class="job glass reveal"><div class="job-date">CURRENT ROLE<br>DATA ENGINEERING</div><div><h3>Data Engineer</h3><div class="job-company">Xenops Technologies · Bangalore, India</div><ul><li>Develop AWS data lake workflows using S3, Glue, Athena and Redshift with Python and PySpark.</li><li>Implement Bronze, Silver and Gold layers for raw ingestion, standardized transformations and curated analytical datasets.</li><li>Address schema drift, incremental processing and data quality through validation, job bookmarks and pipeline monitoring.</li><li>Optimize analytics through Parquet conversion, partitioning, partition pruning and query-aware data layout.</li><li>Orchestrate repeatable workflows with Apache Airflow and tune Spark transformations for dependable processing.</li></ul></div></article>
+        <article class="job glass reveal"><div class="job-date">APR 2022 — AUG 2024<br>DATA EXTRACTION</div><div><h3>Data Mining Engineer</h3><div class="job-company">Hashwave Technologies · Kochi, India</div><ul><li>Built Python-based extraction workflows using Scrapy, Selenium, Playwright and BeautifulSoup.</li><li>Handled dynamic websites, structured and unstructured data, proxy rotation and resilient extraction workflows.</li><li>Cleaned and transformed extracted datasets with Pandas and stored results in MySQL and MongoDB.</li><li>Collaborated on delivery requirements and maintained reusable automation components.</li></ul></div></article>
+        <article class="job glass reveal"><div class="job-date">NOV 2021 — FEB 2022<br>PYTHON DEVELOPMENT</div><div><h3>Python Developer Trainee</h3><div class="job-company">Business Technology Research & Analytics Centre · Kannur, India</div><ul><li>Developed backend modules and REST APIs using Python and Django.</li><li>Implemented database operations, authentication workflows and relational data models.</li></ul></div></article>
+      </div>
+    </div></section>
+    <section class="section" id="projects"><div class="wrap">
+      <div class="section-head reveal"><div><div class="kicker">05 / SELECTED WORK</div><h2>Projects, made<br>to solve real problems.</h2></div><p class="section-intro">A selection of data platform, analytics and Python application work.</p></div>
+      <div class="projects">
+        <article class="project glass reveal"><div class="project-no">PROJECT / 001</div><h3>Automated Data Lake Architecture</h3><p>Designed an AWS data lake using S3, Glue ETL jobs and Athena to centralize analytical data. Automated cataloging and partition strategies to make datasets easier to discover and query.</p><div class="skill-cloud"><span class="tag">S3</span><span class="tag">Glue</span><span class="tag">Athena</span><span class="tag">Python</span></div></article>
+        <article class="project glass reveal delay"><div class="project-no">PROJECT / 002</div><h3>Customer Ticketing Trend System</h3><p>Created a data pipeline concept for ingesting and preparing customer ticket records for trend analysis, operational reporting and business-level metrics.</p><div class="skill-cloud"><span class="tag">Python</span><span class="tag">Airflow</span><span class="tag">S3</span><span class="tag">Redshift</span></div></article>
+        <article class="project glass reveal"><div class="project-no">PROJECT / 003</div><h3>Shipment Data Extractor API</h3><p>Developed a FastAPI-based application to extract key shipment fields from logistics PDFs and expose structured results through a container-number lookup endpoint.</p><div class="skill-cloud"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">PDF parsing</span><span class="tag">API</span></div><a class="project-link" href="https://github.com/Jelvinth/shipmentextractor_ai" target="_blank" rel="noopener">View repository ↗</a></article>
+      </div>
+    </div></section>
+    <section class="section" id="education"><div class="wrap">
+      <div class="section-head reveal"><div><div class="kicker">06 / FOUNDATION</div><h2>Learning is part<br>of the craft.</h2></div></div>
+      <div class="edu-grid"><article class="edu glass reveal"><small>2019 — 2021</small><h3>Master in Network Administration</h3><p>Jetking Learning Centre · Kochi, Kerala</p></article><article class="edu glass reveal delay"><small>COMPLETED 2019</small><h3>Bachelor of Computer Applications</h3><p>Kannur University · Kerala</p></article></div>
+    </div></section>
+    <section class="section" id="contact"><div class="wrap"><div class="contact glass reveal"><div class="kicker">07 / LET’S CONNECT</div><h2>Have a data challenge?<br><span class="gradient">Let’s make it flow.</span></h2><p>Open to conversations about AWS Data Engineering, cloud data platforms, Python development and opportunities to build meaningful products.</p><div class="contact-links"><a href="mailto:jelvinthlakshmanan99@gmail.com">jelvinthlakshmanan99@gmail.com ↗</a><a href="https://www.linkedin.com/in/jelvinth-lakshmanan/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/Jelvinth" target="_blank" rel="noopener">GitHub ↗</a></div><div class="actions" style="justify-content:center"><a class="btn btn-primary" href="assets/docs/Jelvinth%20Lakshmanan.pdf" target="_blank" rel="noopener">Download résumé ↓</a></div></div></div></section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© <span id="year"></span> Jelvinth Lakshmanan. Crafted with intention.</span><span>DESIGNED FOR DATA · BUILT FOR PEOPLE <a href="#home">↑ BACK TO TOP</a></span></div></footer>
+  <script>
+    const menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
+    menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.textContent=open?'×':'☰'});
+    navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰'}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+    const glow=document.getElementById('cursorGlow');if(matchMedia('(pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){window.addEventListener('pointermove',e=>{glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px'},{passive:true})}
+  </script>
 </body>
-
 </html>
